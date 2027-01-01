@@ -1,0 +1,24 @@
+[
+    {
+        "title": "ad",
+        "author": "s",
+        "total_copies": 42,
+        "price": 3.0,
+        "published_year": 2,
+        "domain": "2",
+        "book_id": 1,
+        "no_of_pages": 2,
+        "available_copies": 2
+    },
+    {
+        "title": "Curse of Sita",
+        "author": "Vishu",
+        "total_copies": 45,
+        "price": 780.0,
+        "published_year": "1997",
+        "domain": "Mythology",
+        "book_id": 2,
+        "number_of_pages": 78,
+        "available_copies": 36
+    }
+]
