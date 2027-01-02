@@ -47,12 +47,11 @@ Nayanavani57
 # Future Enhancements
 
 - Add a graphical user interface.
-- Improve database management.<img width="562" height="331" alt="Screenshot 2027-01-02 105418" src="https://github.com/user-attachments/assets/9bb313bf-228a-48a9-9566-4f604d772902" />
-<img width="526" height="832" alt="Screenshot 2027-01-02 105405" src="https://github.com/user-attachments/assets/c2ee68ea-1900-4cfb-8f93-f5fe874fa580" />
-<img width="495" height="737" alt="Screenshot 2027-01-02 105353 - Copy" src="https://github.com/user-attachments/assets/deffde00-c30a-4a2b-89e0-854191066533" />
-<img width="635" height="952" alt="Screenshot 2027-01-02 105341 - Copy" src="https://github.com/user-attachments/assets/f1589c71-e619-45fd-9339-83e0f4c8ff25" />
-<img width="872" height="921" alt="Screenshot 2027-01-02 105321" src="https://github.com/user-attachments/assets/86dca2a0-c88b-4b98-ae1b-010251ffc218" />
-<img width="752" height="367" alt="Screenshot 2027-01-02 104111" src="https://github.com/user-attachments/assets/4a06f702-7df6-47d5-9f69-2066823cd8c7" />
-<img width="752" height="367" alt="Screenshot 2027-01-02 104111" src="https://github.com/user-attachments/assets/b1144201-23cd-4d31-b0b1-848f02265f32" />
-
+- Improve database management.
+- <img width="752" height="367" alt="Screenshot 2027-01-02 104111" src="https://github.com/user-attachments/assets/d3bfd901-341b-47a0-bcc8-a09826bcd079" />
+<img width="562" height="331" alt="Screenshot 2027-01-02 105418" src="https://github.com/user-attachments/assets/b13362dd-6f6e-4926-9823-c0c641e83ba6" />
+<img width="526" height="832" alt="Screenshot 2027-01-02 105405" src="https://github.com/user-attachments/assets/6b5fef76-2fd2-4ce3-81c6-e63f41ba28c6" />
+<img width="495" height="737" alt="Screenshot 2027-01-02 105353 - Copy" src="https://github.com/user-attachments/assets/f8de1011-093e-4f4d-89de-fc6b6a444672" />
+<img width="635" height="952" alt="Screenshot 2027-01-02 105341 - Copy" src="https://github.com/user-attachments/assets/6fdf3606-e39c-4367-abb8-b98f11f3d4e8" />
+<img width="872" height="921" alt="Screenshot 2027-01-02 105321" src="https://github.com/user-attachments/assets/2a926d1f-93d5-4da8-9f2b-daab2f98f57c" />
 - Add advanced search functionality.
